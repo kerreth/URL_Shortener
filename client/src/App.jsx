@@ -1,4 +1,4 @@
-//import { useState } from 'react'
+import { useState } from 'react'
 import './App.css';
 import { Routes, Route } from "react-router";
 import HomePage from './pages/HomePage';
@@ -6,6 +6,15 @@ import ResultPage from './pages/ResultPage';
 
 
 function App() {
+
+  const [shortUrl, setShortUrl] = useState('');
+  const [longUrl, setLongUrl] = useState('');
+
+  function setUrls(short, long) {
+    setShortUrl(short);
+    setLongUrl(long);
+  }
+  console.log("App", setUrls)
 
   return (
       <>
@@ -23,12 +32,9 @@ function App() {
 
         <main className="main_content">
           <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/results" element={<ResultPage />} />
+            <Route path="/" element={<HomePage onShorten={ setUrls }/>} />
+            <Route path="/result" element={<ResultPage shortUrl = {shortUrl} longUrl = {longUrl}/>} />
           </Routes>
-          <section className="overview">
-
-          </section>
         </main>
 
         <footer className="page_footer">

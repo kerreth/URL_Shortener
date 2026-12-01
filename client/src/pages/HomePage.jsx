@@ -2,10 +2,11 @@ import ShortenForm from '.././components/ShortenForm'
 
 
 
-export default function HomePage() {
+export default function HomePage({ onShorten }) {
+    console.log("home", onShorten)
     return (
         <>
-            <ShortenForm />
+            <ShortenForm onShorten={onShorten}/>
             <section className="overview">
 
             </section>

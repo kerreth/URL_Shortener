@@ -1,0 +1,16 @@
+.shortenedLinkBox {
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 80px;
+}
+
+.shortenedLinkArticle {
+    background-color: aquamarine;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-width: 500px;
+    margin-top: 40px;
+}
