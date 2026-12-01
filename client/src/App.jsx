@@ -14,7 +14,6 @@ function App() {
     setShortUrl(short);
     setLongUrl(long);
   }
-  console.log("App", setUrls)
 
   return (
       <>
@@ -32,7 +31,7 @@ function App() {
 
         <main className="main_content">
           <Routes>
-            <Route path="/" element={<HomePage onShorten={ setUrls }/>} />
+            <Route path="/" element={<HomePage onShorten={ setUrls }/>} />  {"Anname HomePage-le kaasa setteri, et ta muudaks siin state-i, sest vaja hiljem lingid kaasa anda url-ile"}
             <Route path="/result" element={<ResultPage shortUrl = {shortUrl} longUrl = {longUrl}/>} />
           </Routes>
         </main>
